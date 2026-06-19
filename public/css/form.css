@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+.centered {
+    margin: 2rem auto;
+    width: 90%;
+    max-width: 40rem;
+}
+
+.centered h1 {
+    text-align: center;
+    margin-bottom: 1.25rem;
+}
+
+.product-form {
+    width: 20rem;
+    max-width: 90%;
+    margin: auto;
+}
+
+.form-control {
+    margin: 1rem 0;
+}
+
+.form-control label,
+.form-control input,
+.form-control textarea {
+    display: block;
+    width: 100%;
+}
+
+.form-control input,
+.form-control textarea {
+    padding: 0.25rem;
+    margin-bottom: 0.5rem;
+    border: 1px solid #dbc441;
+    font-family: inherit;
+    border-radius: 2px;
+}
+
+.form-control textarea {
+    min-height: 6rem;
+    resize: vertical;
+}
+
+.form-control input:focus,
+.form-control textarea:focus {
+    outline: none;
+    border-color: #7306e1;
+}
+
+.product-form button {
+    font: inherit;
+    padding: 0.5rem 1rem;
+    border: 1px solid #dbc441;
+    color: #dbc441;
+    background: white;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.product-form button:hover,
+.product-form button:active,
+.product-form button:focus {
+    background-color: #dbc441;
+    color: white;
+    outline: none;
+}
+
+.auth-card {
+    width: 24rem;
+    max-width: 92%;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    border: 1px solid #ece7d4;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.auth-card p {
+    margin: 0 0 1rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.auth-message {
+    margin-bottom: 1rem;
+    padding: 0.75rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid #e3b3b3;
+    background: #fff3f3;
+    color: #9b2c2c;
+}
+
+.auth-actions {
+    display: flex;
+    justify-content: center;
+}
+
+.auth-switch {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: #7306e1;
+    text-decoration: none;
+}

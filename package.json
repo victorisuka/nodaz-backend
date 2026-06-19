@@ -1,0 +1,31 @@
+{
+  "name": "nodjs-complete-guide",
+  "version": "1.0.0",
+  "description": "Complete Node.js Guide",
+  "license": "ISC",
+  "author": "Victor",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js",
+    "start-server": "node app.js",
+    "admin:promote": "node scripts/promote-user-to-admin.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "@img/sharp-win32-x64": "^0.35.1",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "connect-session-sequelize": "^8.0.6",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "mongodb": "^7.2.0",
+    "mysql2": "^3.22.4",
+    "sequelize": "^6.37.8",
+    "sharp": "^0.35.1",
+    "ws": "^8.21.0"
+  }
+}
